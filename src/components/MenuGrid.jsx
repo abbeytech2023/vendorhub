@@ -9,7 +9,7 @@ export default function MenuGrid({ providers = [], type = "artisan" }) {
   const isEstateAgent = type === "estate_agent";
 
   const allLink = isEstateAgent ? "/estate_agents" : "/artisans";
-  const profileLink = isEstateAgent ? "/estate_agent" : "/artisan";
+  const profileLink = "/artisan";
 
   const heading = isEstateAgent
     ? "Find Real Estate Agents"
