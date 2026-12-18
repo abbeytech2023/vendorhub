@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import Navigation from "./components/Navigation";
 import BecomeVendor from "./pages/BecomeAVendor";
 import VendorRegistration from "./pages/VendorRegistration";
+
 import ArtisansPage from "./pages/Artisans";
 import SuperAdminDashboard from "./pages/SuperAdmin";
 import VendorsSectionPage from "./components/VendorGrid";
@@ -21,7 +22,7 @@ import InstallButton from "./components/InstallButton";
 import Spinner from "./components/Spinner";
 import AboutVendorHub from "./pages/AboutUs";
 import ScrollToTop from "./components/ScrollToTop";
-import RealEstateAgents from "./pages/EstateAgents";
+import RealEstateAgents from "./pages/EstateAgentsPage";
 
 import PublicRoute from "./components/PublicRoute";
 import { useAuthContext } from "./hooks/useAuthContext";

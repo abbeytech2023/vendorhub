@@ -6,10 +6,10 @@ import {
   SlidersHorizontal,
 } from "lucide-react";
 import MenuGrid from "../components/MenuGrid";
-import { useVendors } from "../hooks/useVendors";
+import { useGetArtisans } from "../hooks/useGetArtisans";
 
 export default function ArtisansPage() {
-  const { data: artisans = [], isLoading, error } = useVendors("artisan");
+  const { artisans = [], isLoading, error } = useGetArtisans();
 
   return (
     <div className="min-h-screen bg-green-50">

@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 import { Loader2, ArrowRight } from "lucide-react";
 
 import MenuGrid from "../components/MenuGrid";
-import { useVendors } from "../hooks/useVendors";
+import { useGetArtisans } from "../hooks/useGetArtisans";
 
 export default function ServiceProvider() {
-  const { data: artisans = [], isLoading, error } = useVendors("artisan");
+  const { artisans = [], isLoading, error } = useGetArtisans();
 
   if (isLoading) {
     return (
